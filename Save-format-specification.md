@@ -1,4 +1,4 @@
-The save format specification is in NBT, Named Binary Tag. The library used is [NBT-Lib](https://github.com/Evil-Co/NBT-Lib). All tag names are in UpperCamelCase. Files are GZIP'ed.
+The save format specification is in NBT, Named Binary Tag. The library used is [NBT-Lib](https://github.com/Evil-Co/NBT-Lib). All tag names are in UpperCamelCase. Files are compressed with GZIP (java.util.zip.GZIPOutputStream).
 
 The current version is **1**.
 
