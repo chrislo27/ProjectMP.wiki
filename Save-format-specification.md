@@ -37,7 +37,8 @@ Chunk format
 
 Entity format
 
-* TagCompound - Entity (the data written here is actually written by Entity)
+* TagCompound - Entity (the data written here is actually written by Entity except the EntityType tag)
+  * TagString - EntityType (used to recreate the entity)
   * TagFloat - PosX
   * TagFloat - PosY
   * TagFloat - VeloX
