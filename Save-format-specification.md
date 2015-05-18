@@ -37,7 +37,7 @@ Chunk format
 
 Entity format
 
-* TagCompound - Entity
+* TagCompound - Entity (the data written here is actually written by Entity)
   * TagFloat - PosX
   * TagFloat - PosY
   * TagFloat - VeloX
@@ -46,4 +46,4 @@ Entity format
   * TagFloat - SizeX
   * TagFloat - SizeY
   * note: other data like the [coefficients or speed](https://github.com/chrislo27/ProjectMP/blob/7e1ccc57a3bb18cf3a92796aac3b1f40369ff931/core/src/projectmp/common/entity/Entity.java#L50-L57) aren't saved
-  * entity writes to this compound here
+  * sub-classes of Entity can write to this compound as well
