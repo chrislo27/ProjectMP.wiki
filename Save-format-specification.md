@@ -12,7 +12,7 @@ World format
   * TagInt - WorldWidth (in blocks)
   * TagInt - WorldHeight (in blocks)
   * TagLong - WorldSeed (RNG seed)
-  * TagList - Chunks
+  * TagCompound - Chunks
     * TagCompound - Chunk_X,Y (where X and Y are the **chunk** coordinates)
       * (chunk adds its NBT data here, discussed below)
   * TagList - Entities
