@@ -13,7 +13,8 @@ World format
     * TagCompound - Chunk_X,Y (where X and Y are the **chunk** coordinates)
       * (chunk adds its NBT data here, discussed below)
   * TagList - Entities
-    * TO-DO
+    * TagCompound - Entity
+      * entity writes to this compound, discussed more below
 
 ---
 
@@ -28,3 +29,18 @@ Chunk format
       * TagByteArray - Location (X, Y in the CHUNK)
       * TagString - Type (used to recreate using reflection)
       * other things may be here as the tile entity writes to this compound
+
+---
+
+Entity format
+
+* TagCompound - Entity
+  * TagFloat - PosX
+  * TagFloat - PosY
+  * TagFloat - VeloX
+  * TagFloat - VeloY
+  * TagLong - UUID (64 bit UUID)
+  * TagFloat - SizeX
+  * TagFloat - SizeY
+  * note: other data like the [coefficients or speed](https://github.com/chrislo27/ProjectMP/blob/7e1ccc57a3bb18cf3a92796aac3b1f40369ff931/core/src/projectmp/common/entity/Entity.java#L50-L57) aren't saved
+  * entity writes to this compound here
