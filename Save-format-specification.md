@@ -1,4 +1,4 @@
-The save format specification is in NBT, Named Binary Tag. The library used is [NBT-Lib](https://github.com/Evil-Co/NBT-Lib)
+The save format specification is in NBT, Named Binary Tag. The library used is [NBT-Lib](https://github.com/Evil-Co/NBT-Lib).
 
 ---
 
